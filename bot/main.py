@@ -26,7 +26,7 @@ from keyboards import (
 from admin import router as admin_router
 
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("8957075803:AAHtdILTaDnczKwtxWGk7GYwDy7vx5PSqPI")
 
 ADMIN_ID = 8965415545
 
